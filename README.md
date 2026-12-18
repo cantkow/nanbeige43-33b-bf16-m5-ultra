@@ -10,7 +10,7 @@ lossy quantization. The drafter is served from its bf16 release as published, to
 The engine's `llama` Metal family is new with this recipe and under review upstream as
 [ashhart/TensorFold#1415](https://github.com/ashhart/TensorFold/pull/1415) (the family) and
 [#1417](https://github.com/ashhart/TensorFold/pull/1417) (the drafter): branch `llama-drafter-pr` on
-[BobClawblaw/TensorFold](https://github.com/BobClawblaw/TensorFold/tree/llama-drafter-pr), which carries both, is
+[cantkow/TensorFold](https://github.com/cantkow/TensorFold/tree/llama-drafter-pr), which carries both, is
 pinned in `recipe.toml`.
 
 ## Quick start
@@ -19,7 +19,7 @@ Needs an M5 Mac with the weights' 62 GiB plus a stream's caches free (the M5's t
 Python 3.11+, git, `hf` and [Zig 0.17.0](https://ziglang.org/download/).
 
 ```bash
-git clone https://github.com/BobClawblaw/TensorFold ~/github/TensorFold
+git clone https://github.com/cantkow/TensorFold ~/github/TensorFold
 hf download Nanbeige/Nanbeige4.3-33B --revision c1093c501cc6460427c0ac634db7223d0450c0ee --local-dir ~/models/Nanbeige4.3-33B
 hf download Nanbeige/Nanbeige4.1-3B --revision 9c4555c37921c0982af8fffeee1e0a6e6b953c4f --local-dir ~/models/Nanbeige4.1-3B
 cp local.example.toml local.toml      # then set zig (and paths, if yours differ)
@@ -95,7 +95,7 @@ one stream 92.5-114.0 tokens/s, two 44.1-58.8).
 
 ## Measured
 
-Through [recipe-harness](https://github.com/BobClawblaw/recipe-harness) (targets `nanbeige43-33b-m5` and, with the
+Through [recipe-harness](https://recipes.c21r.com) (targets `nanbeige43-33b-m5` and, with the
 drafter, `nanbeige43-33b-bf16draft-m5`; the qwen Spark recipe's ruler at suite commit 277c842a1481), greedy,
 256-token replies, engine 50fe245a; the raw results are in `evidence/`.
 

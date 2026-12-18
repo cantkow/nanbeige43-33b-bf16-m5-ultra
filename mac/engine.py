@@ -12,7 +12,7 @@ XGRAMMAR_COMMIT = "97787376faee5ed8466cfad57c99855e4ce2f6aa"
 XGRAMMAR_REPO = "https://github.com/mlc-ai/xgrammar"
 
 # where tensorfold_sha lives until the llama family merges upstream
-FORK_REPO = "https://github.com/BobClawblaw/TensorFold"
+FORK_REPO = "https://github.com/cantkow/TensorFold"
 FORK_BRANCH = "llama-drafter-pr"
 
 
